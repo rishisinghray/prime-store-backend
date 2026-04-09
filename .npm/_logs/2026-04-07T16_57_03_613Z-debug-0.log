@@ -1,0 +1,341 @@
+0 verbose cli /data/data/com.termux/files/usr/bin/node /data/data/com.termux/files/usr/bin/npm
+1 info using npm@11.12.1
+2 info using node@v25.8.2
+3 silly config load:file:/data/data/com.termux/files/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/data/data/com.termux/files/home/.npmrc
+5 silly config load:file:/data/data/com.termux/files/usr/etc/npmrc
+6 verbose title npm install express mongoose cors dotenv jsonwebtoken google-auth-library
+7 verbose argv "install" "express" "mongoose" "cors" "dotenv" "jsonwebtoken" "google-auth-library"
+8 verbose logfile logs-max:10 dir:/data/data/com.termux/files/home/.npm/_logs/2026-04-07T16_57_03_613Z-
+9 verbose logfile /data/data/com.termux/files/home/.npm/_logs/2026-04-07T16_57_03_613Z-debug-0.log
+10 silly logfile done cleaning log files
+11 silly packumentCache heap:1174405120 maxSize:293601280 maxEntrySize:146800640
+12 silly idealTree buildDeps
+13 silly fetch manifest express@*
+14 silly packumentCache full:https://registry.npmjs.org/express cache-miss
+15 http cache https://registry.npmjs.org/express 128ms (cache hit)
+16 silly packumentCache full:https://registry.npmjs.org/express set size:801257 disposed:false
+17 silly fetch manifest mongoose@*
+18 silly packumentCache full:https://registry.npmjs.org/mongoose cache-miss
+19 http cache https://registry.npmjs.org/mongoose 41ms (cache hit)
+20 silly packumentCache full:https://registry.npmjs.org/mongoose set size:4120689 disposed:false
+21 silly fetch manifest cors@*
+22 silly packumentCache full:https://registry.npmjs.org/cors cache-miss
+23 http cache https://registry.npmjs.org/cors 15ms (cache hit)
+24 silly packumentCache full:https://registry.npmjs.org/cors set size:77956 disposed:false
+25 silly fetch manifest dotenv@*
+26 silly packumentCache full:https://registry.npmjs.org/dotenv cache-miss
+27 http cache https://registry.npmjs.org/dotenv 16ms (cache hit)
+28 silly packumentCache full:https://registry.npmjs.org/dotenv set size:274301 disposed:false
+29 silly fetch manifest jsonwebtoken@*
+30 silly packumentCache full:https://registry.npmjs.org/jsonwebtoken cache-miss
+31 http cache https://registry.npmjs.org/jsonwebtoken 14ms (cache hit)
+32 silly packumentCache full:https://registry.npmjs.org/jsonwebtoken set size:183610 disposed:false
+33 silly fetch manifest google-auth-library@*
+34 silly packumentCache full:https://registry.npmjs.org/google-auth-library cache-miss
+35 http cache https://registry.npmjs.org/google-auth-library 15ms (cache hit)
+36 silly packumentCache full:https://registry.npmjs.org/google-auth-library set size:724318 disposed:false
+37 silly placeDep ROOT cors@2.8.6 OK for: home@1.0.0 want: *
+38 silly placeDep ROOT dotenv@17.4.1 OK for: home@1.0.0 want: *
+39 silly placeDep ROOT express@5.2.1 OK for: home@1.0.0 want: *
+40 silly placeDep ROOT google-auth-library@10.6.2 OK for: home@1.0.0 want: *
+41 silly placeDep ROOT jsonwebtoken@9.0.3 OK for: home@1.0.0 want: *
+42 silly placeDep ROOT mongoose@9.4.1 OK for: home@1.0.0 want: *
+43 silly fetch manifest object-assign@^4
+44 silly packumentCache full:https://registry.npmjs.org/object-assign cache-miss
+45 silly fetch manifest vary@^1
+46 silly packumentCache full:https://registry.npmjs.org/vary cache-miss
+47 silly fetch manifest qs@^6.14.0
+48 silly packumentCache full:https://registry.npmjs.org/qs cache-miss
+49 silly fetch manifest depd@^2.0.0
+50 silly packumentCache full:https://registry.npmjs.org/depd cache-miss
+51 silly fetch manifest etag@^1.8.1
+52 silly packumentCache full:https://registry.npmjs.org/etag cache-miss
+53 silly fetch manifest once@^1.4.0
+54 silly packumentCache full:https://registry.npmjs.org/once cache-miss
+55 silly fetch manifest send@^1.1.0
+56 silly packumentCache full:https://registry.npmjs.org/send cache-miss
+57 http cache https://registry.npmjs.org/vary 60ms (cache hit)
+58 silly packumentCache full:https://registry.npmjs.org/vary set size:16018 disposed:false
+59 silly fetch manifest vary@^1.1.2
+60 silly packumentCache full:https://registry.npmjs.org/vary cache-hit
+61 silly fetch manifest debug@^4.4.0
+62 silly packumentCache full:https://registry.npmjs.org/debug cache-miss
+63 http cache https://registry.npmjs.org/object-assign 69ms (cache hit)
+64 silly packumentCache full:https://registry.npmjs.org/object-assign set size:28988 disposed:false
+65 silly fetch manifest fresh@^2.0.0
+66 silly packumentCache full:https://registry.npmjs.org/fresh cache-miss
+67 http cache https://registry.npmjs.org/send 83ms (cache hit)
+68 silly packumentCache full:https://registry.npmjs.org/send set size:152810 disposed:false
+69 silly fetch manifest cookie@^0.7.1
+70 silly packumentCache full:https://registry.npmjs.org/cookie cache-miss
+71 http cache https://registry.npmjs.org/depd 104ms (cache hit)
+72 silly packumentCache full:https://registry.npmjs.org/depd set size:40182 disposed:false
+73 silly fetch manifest router@^2.2.0
+74 silly packumentCache full:https://registry.npmjs.org/router cache-miss
+75 http cache https://registry.npmjs.org/qs 114ms (cache hit)
+76 silly packumentCache full:https://registry.npmjs.org/qs set size:350258 disposed:false
+77 silly fetch manifest accepts@^2.0.0
+78 silly packumentCache full:https://registry.npmjs.org/accepts cache-miss
+79 http cache https://registry.npmjs.org/once 119ms (cache hit)
+80 silly packumentCache full:https://registry.npmjs.org/once set size:11752 disposed:false
+81 silly fetch manifest type-is@^2.0.1
+82 silly packumentCache full:https://registry.npmjs.org/type-is cache-miss
+83 http cache https://registry.npmjs.org/etag 126ms (cache hit)
+84 silly packumentCache full:https://registry.npmjs.org/etag set size:30032 disposed:false
+85 silly fetch manifest parseurl@^1.3.3
+86 silly packumentCache full:https://registry.npmjs.org/parseurl cache-miss
+87 http cache https://registry.npmjs.org/debug 117ms (cache hit)
+88 silly packumentCache full:https://registry.npmjs.org/debug set size:195840 disposed:false
+89 silly fetch manifest statuses@^2.0.1
+90 silly packumentCache full:https://registry.npmjs.org/statuses cache-miss
+91 http cache https://registry.npmjs.org/fresh 125ms (cache hit)
+92 silly packumentCache full:https://registry.npmjs.org/fresh set size:25427 disposed:false
+93 silly fetch manifest encodeurl@^2.0.0
+94 silly packumentCache full:https://registry.npmjs.org/encodeurl cache-miss
+95 http cache https://registry.npmjs.org/router 100ms (cache hit)
+96 silly packumentCache full:https://registry.npmjs.org/router set size:116499 disposed:false
+97 silly fetch manifest mime-types@^3.0.0
+98 silly packumentCache full:https://registry.npmjs.org/mime-types cache-miss
+99 http cache https://registry.npmjs.org/cookie 120ms (cache hit)
+100 silly packumentCache full:https://registry.npmjs.org/cookie set size:72891 disposed:false
+101 silly fetch manifest proxy-addr@^2.0.7
+102 silly packumentCache full:https://registry.npmjs.org/proxy-addr cache-miss
+103 http cache https://registry.npmjs.org/type-is 100ms (cache hit)
+104 silly packumentCache full:https://registry.npmjs.org/type-is set size:86196 disposed:false
+105 silly fetch manifest body-parser@^2.2.1
+106 silly packumentCache full:https://registry.npmjs.org/body-parser cache-miss
+107 http cache https://registry.npmjs.org/parseurl 102ms (cache hit)
+108 silly packumentCache full:https://registry.npmjs.org/parseurl set size:24148 disposed:false
+109 silly fetch manifest escape-html@^1.0.3
+110 silly packumentCache full:https://registry.npmjs.org/escape-html cache-miss
+111 http cache https://registry.npmjs.org/accepts 133ms (cache hit)
+112 silly packumentCache full:https://registry.npmjs.org/accepts set size:77054 disposed:false
+113 silly fetch manifest http-errors@^2.0.0
+114 silly packumentCache full:https://registry.npmjs.org/http-errors cache-miss
+115 http cache https://registry.npmjs.org/statuses 110ms (cache hit)
+116 silly packumentCache full:https://registry.npmjs.org/statuses set size:37117 disposed:false
+117 silly fetch manifest on-finished@^2.4.1
+118 silly packumentCache full:https://registry.npmjs.org/on-finished cache-miss
+119 http cache https://registry.npmjs.org/encodeurl 106ms (cache hit)
+120 silly packumentCache full:https://registry.npmjs.org/encodeurl set size:12296 disposed:false
+121 silly fetch manifest content-type@^1.0.5
+122 silly packumentCache full:https://registry.npmjs.org/content-type cache-miss
+123 http cache https://registry.npmjs.org/proxy-addr 92ms (cache hit)
+124 silly packumentCache full:https://registry.npmjs.org/proxy-addr set size:61619 disposed:false
+125 silly fetch manifest finalhandler@^2.1.0
+126 silly packumentCache full:https://registry.npmjs.org/finalhandler cache-miss
+127 http cache https://registry.npmjs.org/mime-types 113ms (cache hit)
+128 silly packumentCache full:https://registry.npmjs.org/mime-types set size:139110 disposed:false
+129 silly fetch manifest range-parser@^1.2.1
+130 silly packumentCache full:https://registry.npmjs.org/range-parser cache-miss
+131 http cache https://registry.npmjs.org/body-parser 106ms (cache hit)
+132 silly packumentCache full:https://registry.npmjs.org/body-parser set size:216830 disposed:false
+133 silly fetch manifest serve-static@^2.2.0
+134 silly packumentCache full:https://registry.npmjs.org/serve-static cache-miss
+135 http cache https://registry.npmjs.org/escape-html 101ms (cache hit)
+136 silly packumentCache full:https://registry.npmjs.org/escape-html set size:7345 disposed:false
+137 silly fetch manifest cookie-signature@^1.2.1
+138 silly packumentCache full:https://registry.npmjs.org/cookie-signature cache-miss
+139 http cache https://registry.npmjs.org/http-errors 95ms (cache hit)
+140 silly packumentCache full:https://registry.npmjs.org/http-errors set size:71987 disposed:false
+141 silly fetch manifest merge-descriptors@^2.0.0
+142 silly packumentCache full:https://registry.npmjs.org/merge-descriptors cache-miss
+143 http cache https://registry.npmjs.org/on-finished 103ms (cache hit)
+144 silly packumentCache full:https://registry.npmjs.org/on-finished set size:23212 disposed:false
+145 silly fetch manifest content-disposition@^1.0.0
+146 silly packumentCache full:https://registry.npmjs.org/content-disposition cache-miss
+147 http cache https://registry.npmjs.org/finalhandler 96ms (cache hit)
+148 silly packumentCache full:https://registry.npmjs.org/finalhandler set size:79291 disposed:false
+149 silly fetch manifest base64-js@^1.3.0
+150 silly packumentCache full:https://registry.npmjs.org/base64-js cache-miss
+151 http cache https://registry.npmjs.org/content-type 112ms (cache hit)
+152 silly packumentCache full:https://registry.npmjs.org/content-type set size:17311 disposed:false
+153 silly fetch manifest ecdsa-sig-formatter@^1.0.11
+154 silly packumentCache full:https://registry.npmjs.org/ecdsa-sig-formatter cache-miss
+155 http cache https://registry.npmjs.org/range-parser 95ms (cache hit)
+156 silly packumentCache full:https://registry.npmjs.org/range-parser set size:22228 disposed:false
+157 silly fetch manifest gaxios@^7.1.4
+158 silly packumentCache full:https://registry.npmjs.org/gaxios cache-miss
+159 http cache https://registry.npmjs.org/serve-static 85ms (cache hit)
+160 silly packumentCache full:https://registry.npmjs.org/serve-static set size:150391 disposed:false
+161 silly fetch manifest gcp-metadata@8.1.2
+162 silly packumentCache full:https://registry.npmjs.org/gcp-metadata cache-miss
+163 http cache https://registry.npmjs.org/merge-descriptors 79ms (cache hit)
+164 silly packumentCache full:https://registry.npmjs.org/merge-descriptors set size:16527 disposed:false
+165 silly fetch manifest google-logging-utils@1.1.3
+166 silly packumentCache full:https://registry.npmjs.org/google-logging-utils cache-miss
+167 http cache https://registry.npmjs.org/cookie-signature 96ms (cache hit)
+168 silly packumentCache full:https://registry.npmjs.org/cookie-signature set size:21777 disposed:false
+169 silly fetch manifest jws@^4.0.0
+170 silly packumentCache full:https://registry.npmjs.org/jws cache-miss
+171 http cache https://registry.npmjs.org/content-disposition 70ms (cache hit)
+172 silly packumentCache full:https://registry.npmjs.org/content-disposition set size:34469 disposed:false
+173 silly fetch manifest ms@^2.1.1
+174 silly packumentCache full:https://registry.npmjs.org/ms cache-miss
+175 http cache https://registry.npmjs.org/base64-js 72ms (cache hit)
+176 silly packumentCache full:https://registry.npmjs.org/base64-js set size:41270 disposed:false
+177 silly fetch manifest jws@^4.0.1
+178 silly packumentCache full:https://registry.npmjs.org/jws cache-miss
+179 http cache https://registry.npmjs.org/ecdsa-sig-formatter 72ms (cache hit)
+180 silly packumentCache full:https://registry.npmjs.org/ecdsa-sig-formatter set size:23546 disposed:false
+181 silly fetch manifest semver@^7.5.4
+182 silly packumentCache full:https://registry.npmjs.org/semver cache-miss
+183 http cache https://registry.npmjs.org/google-logging-utils 57ms (cache hit)
+184 silly packumentCache full:https://registry.npmjs.org/google-logging-utils set size:21694 disposed:false
+185 silly fetch manifest lodash.once@^4.0.0
+186 silly packumentCache full:https://registry.npmjs.org/lodash.once cache-miss
+187 http cache https://registry.npmjs.org/jws 61ms (cache hit)
+188 silly packumentCache full:https://registry.npmjs.org/jws set size:48919 disposed:false
+189 silly fetch manifest lodash.includes@^4.3.0
+190 silly packumentCache full:https://registry.npmjs.org/lodash.includes cache-miss
+191 http cache https://registry.npmjs.org/gcp-metadata 78ms (cache hit)
+192 silly packumentCache full:https://registry.npmjs.org/gcp-metadata set size:191448 disposed:false
+193 silly fetch manifest lodash.isnumber@^3.0.3
+194 silly packumentCache full:https://registry.npmjs.org/lodash.isnumber cache-miss
+195 http cache https://registry.npmjs.org/gaxios 100ms (cache hit)
+196 silly packumentCache full:https://registry.npmjs.org/gaxios set size:345358 disposed:false
+197 silly fetch manifest lodash.isstring@^4.0.1
+198 silly packumentCache full:https://registry.npmjs.org/lodash.isstring cache-miss
+199 http cache https://registry.npmjs.org/jws 67ms (cache hit)
+200 silly packumentCache full:https://registry.npmjs.org/jws set size:48919 disposed:false
+201 silly packumentCache full:https://registry.npmjs.org/jws dispose
+202 silly fetch manifest lodash.isboolean@^3.0.3
+203 silly packumentCache full:https://registry.npmjs.org/lodash.isboolean cache-miss
+204 http cache https://registry.npmjs.org/lodash.once 58ms (cache hit)
+205 silly packumentCache full:https://registry.npmjs.org/lodash.once set size:23407 disposed:false
+206 silly fetch manifest lodash.isinteger@^4.0.4
+207 silly packumentCache full:https://registry.npmjs.org/lodash.isinteger cache-miss
+208 http cache https://registry.npmjs.org/lodash.includes 65ms (cache hit)
+209 silly packumentCache full:https://registry.npmjs.org/lodash.includes set size:27594 disposed:false
+210 silly fetch manifest lodash.isplainobject@^4.0.6
+211 silly packumentCache full:https://registry.npmjs.org/lodash.isplainobject cache-miss
+212 http cache https://registry.npmjs.org/ms 99ms (cache hit)
+213 silly packumentCache full:https://registry.npmjs.org/ms set size:92208 disposed:false
+214 silly fetch manifest kareem@3.2.0
+215 silly packumentCache full:https://registry.npmjs.org/kareem cache-miss
+216 http cache https://registry.npmjs.org/lodash.isstring 57ms (cache hit)
+217 silly packumentCache full:https://registry.npmjs.org/lodash.isstring set size:21368 disposed:false
+218 silly fetch manifest mongodb@~7.1
+219 silly packumentCache full:https://registry.npmjs.org/mongodb cache-miss
+220 http cache https://registry.npmjs.org/lodash.isnumber 78ms (cache hit)
+221 silly packumentCache full:https://registry.npmjs.org/lodash.isnumber set size:21368 disposed:false
+222 silly fetch manifest mpath@0.9.0
+223 silly packumentCache full:https://registry.npmjs.org/mpath cache-miss
+224 http cache https://registry.npmjs.org/semver 111ms (cache hit)
+225 silly packumentCache full:https://registry.npmjs.org/semver set size:229620 disposed:false
+226 silly fetch manifest mquery@6.0.0
+227 silly packumentCache full:https://registry.npmjs.org/mquery cache-miss
+228 http cache https://registry.npmjs.org/lodash.isboolean 77ms (cache hit)
+229 silly packumentCache full:https://registry.npmjs.org/lodash.isboolean set size:21437 disposed:false
+230 silly fetch manifest ms@2.1.3
+231 silly packumentCache full:https://registry.npmjs.org/ms cache-hit
+232 silly fetch manifest sift@17.1.3
+233 silly packumentCache full:https://registry.npmjs.org/sift cache-miss
+234 http cache https://registry.npmjs.org/lodash.isinteger 111ms (cache hit)
+235 silly packumentCache full:https://registry.npmjs.org/lodash.isinteger set size:10827 disposed:false
+236 http cache https://registry.npmjs.org/lodash.isplainobject 110ms (cache hit)
+237 silly packumentCache full:https://registry.npmjs.org/lodash.isplainobject set size:38531 disposed:false
+238 http cache https://registry.npmjs.org/mpath 88ms (cache hit)
+239 silly packumentCache full:https://registry.npmjs.org/mpath set size:50832 disposed:false
+240 http cache https://registry.npmjs.org/kareem 108ms (cache hit)
+241 silly packumentCache full:https://registry.npmjs.org/kareem set size:116338 disposed:false
+242 http cache https://registry.npmjs.org/mquery 90ms (cache hit)
+243 silly packumentCache full:https://registry.npmjs.org/mquery set size:172977 disposed:false
+244 http cache https://registry.npmjs.org/mongodb 153ms (cache hit)
+245 silly packumentCache full:https://registry.npmjs.org/mongodb set size:4186814 disposed:false
+246 http cache https://registry.npmjs.org/sift 214ms (cache hit)
+247 silly packumentCache full:https://registry.npmjs.org/sift set size:398463 disposed:false
+248 silly placeDep ROOT object-assign@4.1.1 OK for: cors@2.8.6 want: ^4
+249 silly placeDep ROOT vary@1.1.2 OK for: cors@2.8.6 want: ^1
+250 silly placeDep ROOT accepts@2.0.0 OK for: express@5.2.1 want: ^2.0.0
+251 silly placeDep ROOT body-parser@2.2.2 OK for: express@5.2.1 want: ^2.2.1
+252 silly placeDep ROOT content-disposition@1.0.1 OK for: express@5.2.1 want: ^1.0.0
+253 silly placeDep ROOT content-type@1.0.5 OK for: express@5.2.1 want: ^1.0.5
+254 silly placeDep ROOT cookie@0.7.2 OK for: express@5.2.1 want: ^0.7.1
+255 silly placeDep ROOT cookie-signature@1.2.2 OK for: express@5.2.1 want: ^1.2.1
+256 silly placeDep ROOT debug@4.4.3 OK for: express@5.2.1 want: ^4.4.0
+257 silly placeDep ROOT depd@2.0.0 OK for: express@5.2.1 want: ^2.0.0
+258 silly placeDep ROOT encodeurl@2.0.0 OK for: express@5.2.1 want: ^2.0.0
+259 silly placeDep ROOT escape-html@1.0.3 OK for: express@5.2.1 want: ^1.0.3
+260 silly placeDep ROOT etag@1.8.1 OK for: express@5.2.1 want: ^1.8.1
+261 silly placeDep ROOT finalhandler@2.1.1 OK for: express@5.2.1 want: ^2.1.0
+262 silly placeDep ROOT fresh@2.0.0 OK for: express@5.2.1 want: ^2.0.0
+263 silly placeDep ROOT http-errors@2.0.1 OK for: express@5.2.1 want: ^2.0.0
+264 silly placeDep ROOT merge-descriptors@2.0.0 OK for: express@5.2.1 want: ^2.0.0
+265 silly placeDep ROOT mime-types@3.0.2 OK for: express@5.2.1 want: ^3.0.0
+266 silly placeDep ROOT on-finished@2.4.1 OK for: express@5.2.1 want: ^2.4.1
+267 silly placeDep ROOT once@1.4.0 OK for: express@5.2.1 want: ^1.4.0
+268 silly placeDep ROOT parseurl@1.3.3 OK for: express@5.2.1 want: ^1.3.3
+269 silly placeDep ROOT proxy-addr@2.0.7 OK for: express@5.2.1 want: ^2.0.7
+270 silly placeDep ROOT qs@6.15.0 OK for: express@5.2.1 want: ^6.14.0
+271 silly placeDep ROOT range-parser@1.2.1 OK for: express@5.2.1 want: ^1.2.1
+272 silly placeDep ROOT router@2.2.0 OK for: express@5.2.1 want: ^2.2.0
+273 silly placeDep ROOT send@1.2.1 OK for: express@5.2.1 want: ^1.1.0
+274 silly placeDep ROOT serve-static@2.2.1 OK for: express@5.2.1 want: ^2.2.0
+275 silly placeDep ROOT statuses@2.0.2 OK for: express@5.2.1 want: ^2.0.1
+276 silly placeDep ROOT type-is@2.0.1 OK for: express@5.2.1 want: ^2.0.1
+277 silly fetch manifest negotiator@^1.0.0
+278 silly packumentCache full:https://registry.npmjs.org/negotiator cache-miss
+279 silly fetch manifest bytes@^3.1.2
+280 silly packumentCache full:https://registry.npmjs.org/bytes cache-miss
+281 silly fetch manifest debug@^4.4.3
+282 silly packumentCache full:https://registry.npmjs.org/debug cache-hit
+283 silly fetch manifest iconv-lite@^0.7.0
+284 silly packumentCache full:https://registry.npmjs.org/iconv-lite cache-miss
+285 silly fetch manifest qs@^6.14.1
+286 silly packumentCache full:https://registry.npmjs.org/qs cache-hit
+287 silly fetch manifest raw-body@^3.0.1
+288 silly packumentCache full:https://registry.npmjs.org/raw-body cache-miss
+289 silly fetch manifest ms@^2.1.3
+290 silly packumentCache full:https://registry.npmjs.org/ms cache-hit
+291 silly fetch manifest inherits@~2.0.4
+292 silly packumentCache full:https://registry.npmjs.org/inherits cache-miss
+293 silly fetch manifest setprototypeof@~1.2.0
+294 silly packumentCache full:https://registry.npmjs.org/setprototypeof cache-miss
+295 silly fetch manifest statuses@~2.0.2
+296 silly packumentCache full:https://registry.npmjs.org/statuses cache-hit
+297 silly fetch manifest toidentifier@~1.0.1
+298 silly packumentCache full:https://registry.npmjs.org/toidentifier cache-miss
+299 http cache https://registry.npmjs.org/negotiator 128ms (cache hit)
+300 silly packumentCache full:https://registry.npmjs.org/negotiator set size:48046 disposed:false
+301 silly fetch manifest mime-db@^1.54.0
+302 silly packumentCache full:https://registry.npmjs.org/mime-db cache-miss
+303 http cache https://registry.npmjs.org/bytes 136ms (cache hit)
+304 silly packumentCache full:https://registry.npmjs.org/bytes set size:37018 disposed:false
+305 silly fetch manifest ee-first@1.1.1
+306 silly packumentCache full:https://registry.npmjs.org/ee-first cache-miss
+307 http cache https://registry.npmjs.org/iconv-lite 144ms (cache hit)
+308 silly packumentCache full:https://registry.npmjs.org/iconv-lite set size:120557 disposed:false
+309 silly fetch manifest wrappy@1
+310 silly packumentCache full:https://registry.npmjs.org/wrappy cache-miss
+311 http cache https://registry.npmjs.org/raw-body 147ms (cache hit)
+312 silly packumentCache full:https://registry.npmjs.org/raw-body set size:117822 disposed:false
+313 silly fetch manifest forwarded@0.2.0
+314 silly packumentCache full:https://registry.npmjs.org/forwarded cache-miss
+315 http cache https://registry.npmjs.org/toidentifier 147ms (cache hit)
+316 silly packumentCache full:https://registry.npmjs.org/toidentifier set size:12006 disposed:false
+317 silly fetch manifest ipaddr.js@1.9.1
+318 silly packumentCache full:https://registry.npmjs.org/ipaddr.js cache-miss
+319 http cache https://registry.npmjs.org/mime-db 64ms (cache hit)
+320 silly packumentCache full:https://registry.npmjs.org/mime-db set size:164953 disposed:false
+321 silly fetch manifest side-channel@^1.1.0
+322 silly packumentCache full:https://registry.npmjs.org/side-channel cache-miss
+323 http cache https://registry.npmjs.org/ee-first 67ms (cache hit)
+324 silly packumentCache full:https://registry.npmjs.org/ee-first set size:15327 disposed:false
+325 silly fetch manifest is-promise@^4.0.0
+326 silly packumentCache full:https://registry.npmjs.org/is-promise cache-miss
+327 http cache https://registry.npmjs.org/wrappy 66ms (cache hit)
+328 silly packumentCache full:https://registry.npmjs.org/wrappy set size:7682 disposed:false
+329 silly fetch manifest path-to-regexp@^8.0.0
+330 silly packumentCache full:https://registry.npmjs.org/path-to-regexp cache-miss
+331 http cache https://registry.npmjs.org/forwarded 76ms (cache hit)
+332 silly packumentCache full:https://registry.npmjs.org/forwarded set size:11229 disposed:false
+333 silly fetch manifest statuses@^2.0.2
+334 silly packumentCache full:https://registry.npmjs.org/statuses cache-hit
+335 silly fetch manifest media-typer@^1.1.0
+336 silly packumentCache full:https://registry.npmjs.org/media-typer cache-miss
+337 http cache https://registry.npmjs.org/ipaddr.js 79ms (cache hit)
+338 silly packumentCache full:https://registry.npmjs.org/ipaddr.js set size:67857 disposed:false
+339 http cache https://registry.npmjs.org/path-to-regexp 58ms (cache hit)
+340 silly packumentCache full:https://registry.npmjs.org/path-to-regexp set size:216334 disposed:false

@@ -1,0 +1,330 @@
+0 verbose cli /data/data/com.termux/files/usr/bin/node /data/data/com.termux/files/usr/bin/npm
+1 info using npm@11.12.1
+2 info using node@v25.8.2
+3 silly config load:file:/data/data/com.termux/files/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/data/data/com.termux/files/home/.npmrc
+5 silly config load:file:/data/data/com.termux/files/usr/etc/npmrc
+6 verbose title npm install express mongoose
+7 verbose argv "install" "express" "mongoose"
+8 verbose logfile logs-max:10 dir:/data/data/com.termux/files/home/.npm/_logs/2026-04-08T03_08_56_353Z-
+9 verbose logfile /data/data/com.termux/files/home/.npm/_logs/2026-04-08T03_08_56_353Z-debug-0.log
+10 silly logfile done cleaning log files
+11 silly packumentCache heap:1174405120 maxSize:293601280 maxEntrySize:146800640
+12 silly idealTree buildDeps
+13 silly fetch manifest express@^5.0.0
+14 silly packumentCache full:https://registry.npmjs.org/express cache-miss
+15 http fetch GET 200 https://registry.npmjs.org/express 1022ms (cache revalidated)
+16 silly packumentCache full:https://registry.npmjs.org/express set size:801257 disposed:false
+17 silly fetch manifest mongoose@^8.0.0
+18 silly packumentCache full:https://registry.npmjs.org/mongoose cache-miss
+19 http fetch GET 200 https://registry.npmjs.org/mongoose 453ms (cache revalidated)
+20 silly packumentCache full:https://registry.npmjs.org/mongoose set size:4120689 disposed:false
+21 silly placeDep ROOT express@5.2.1 REPLACE for: home@1.0.0 want: ^5.0.0
+22 silly placeDep ROOT mongoose@8.23.0 REPLACE for: home@1.0.0 want: ^8.0.0
+23 silly fetch manifest bson@^6.10.4
+24 silly packumentCache full:https://registry.npmjs.org/bson cache-miss
+25 silly fetch manifest kareem@2.6.3
+26 silly packumentCache full:https://registry.npmjs.org/kareem cache-miss
+27 silly fetch manifest mquery@5.0.0
+28 silly packumentCache full:https://registry.npmjs.org/mquery cache-miss
+29 silly fetch manifest mongodb@~6.20.0
+30 silly packumentCache full:https://registry.npmjs.org/mongodb cache-miss
+31 http fetch GET 200 https://registry.npmjs.org/bson 438ms (cache revalidated)
+32 silly packumentCache full:https://registry.npmjs.org/bson set size:580424 disposed:false
+33 http fetch GET 200 https://registry.npmjs.org/kareem 790ms (cache revalidated)
+34 silly packumentCache full:https://registry.npmjs.org/kareem set size:116338 disposed:false
+35 http fetch GET 200 https://registry.npmjs.org/mongodb 824ms (cache revalidated)
+36 silly packumentCache full:https://registry.npmjs.org/mongodb set size:4186814 disposed:false
+37 http fetch GET 200 https://registry.npmjs.org/mquery 1173ms (cache revalidated)
+38 silly packumentCache full:https://registry.npmjs.org/mquery set size:172977 disposed:false
+39 silly fetch manifest @aws-sdk/credential-providers@^3.188.0
+40 silly packumentCache full:https://registry.npmjs.org/@aws-sdk%2fcredential-providers cache-miss
+41 http fetch GET 200 https://registry.npmjs.org/@aws-sdk%2fcredential-providers 1017ms (cache updated)
+42 silly packumentCache full:https://registry.npmjs.org/@aws-sdk%2fcredential-providers set size:undefined disposed:false
+43 silly fetch manifest @mongodb-js/zstd@^1.1.0 || ^2.0.0
+44 silly packumentCache full:https://registry.npmjs.org/@mongodb-js%2fzstd cache-miss
+45 http fetch GET 200 https://registry.npmjs.org/@mongodb-js%2fzstd 367ms (cache revalidated)
+46 silly packumentCache full:https://registry.npmjs.org/@mongodb-js%2fzstd set size:99219 disposed:false
+47 silly fetch manifest gcp-metadata@^5.2.0
+48 silly packumentCache full:https://registry.npmjs.org/gcp-metadata cache-miss
+49 http fetch GET 200 https://registry.npmjs.org/gcp-metadata 165ms (cache revalidated)
+50 silly packumentCache full:https://registry.npmjs.org/gcp-metadata set size:191448 disposed:false
+51 silly fetch manifest kerberos@^2.0.1
+52 silly packumentCache full:https://registry.npmjs.org/kerberos cache-miss
+53 http fetch GET 200 https://registry.npmjs.org/kerberos 140ms (cache revalidated)
+54 silly packumentCache full:https://registry.npmjs.org/kerberos set size:117537 disposed:false
+55 silly fetch manifest mongodb-client-encryption@>=6.0.0 <7
+56 silly packumentCache full:https://registry.npmjs.org/mongodb-client-encryption cache-miss
+57 http fetch GET 200 https://registry.npmjs.org/mongodb-client-encryption 461ms (cache revalidated)
+58 silly packumentCache full:https://registry.npmjs.org/mongodb-client-encryption set size:262386 disposed:false
+59 silly fetch manifest snappy@^7.3.2
+60 silly packumentCache full:https://registry.npmjs.org/snappy cache-miss
+61 http fetch GET 200 https://registry.npmjs.org/snappy 139ms (cache revalidated)
+62 silly packumentCache full:https://registry.npmjs.org/snappy set size:185121 disposed:false
+63 silly fetch manifest socks@^2.7.1
+64 silly packumentCache full:https://registry.npmjs.org/socks cache-miss
+65 http fetch GET 200 https://registry.npmjs.org/socks 143ms (cache revalidated)
+66 silly packumentCache full:https://registry.npmjs.org/socks set size:168523 disposed:false
+67 silly placeDep ROOT bson@6.10.4 OK for: mongoose@8.23.0 want: ^6.10.4
+68 silly placeDep ROOT kareem@2.6.3 OK for: mongoose@8.23.0 want: 2.6.3
+69 silly placeDep node_modules/mongoose mongodb@6.20.0 OK for: mongoose@8.23.0 want: ~6.20.0
+70 silly placeDep node_modules/mongoose gcp-metadata@5.3.0 OK for: mongodb@6.20.0 want: ^5.2.0
+71 silly placeDep ROOT mquery@5.0.0 OK for: mongoose@8.23.0 want: 5.0.0
+72 silly fetch manifest @mongodb-js/saslprep@^1.3.0
+73 silly packumentCache full:https://registry.npmjs.org/@mongodb-js%2fsaslprep cache-miss
+74 silly fetch manifest mongodb-connection-string-url@^3.0.2
+75 silly packumentCache full:https://registry.npmjs.org/mongodb-connection-string-url cache-miss
+76 silly fetch manifest gaxios@^5.0.0
+77 silly packumentCache full:https://registry.npmjs.org/gaxios cache-miss
+78 http fetch GET 200 https://registry.npmjs.org/gaxios 331ms (cache revalidated)
+79 silly packumentCache full:https://registry.npmjs.org/gaxios set size:345358 disposed:false
+80 http fetch GET 200 https://registry.npmjs.org/mongodb-connection-string-url 381ms (cache revalidated)
+81 silly packumentCache full:https://registry.npmjs.org/mongodb-connection-string-url set size:127890 disposed:false
+82 http fetch GET 200 https://registry.npmjs.org/@mongodb-js%2fsaslprep 1703ms (cache revalidated)
+83 silly packumentCache full:https://registry.npmjs.org/@mongodb-js%2fsaslprep set size:96350 disposed:false
+84 silly placeDep node_modules/mongoose gaxios@5.1.3 OK for: gcp-metadata@5.3.0 want: ^5.0.0
+85 silly fetch manifest is-stream@^2.0.0
+86 silly packumentCache full:https://registry.npmjs.org/is-stream cache-miss
+87 silly fetch manifest node-fetch@^2.6.9
+88 silly packumentCache full:https://registry.npmjs.org/node-fetch cache-miss
+89 silly fetch manifest https-proxy-agent@^5.0.0
+90 silly packumentCache full:https://registry.npmjs.org/https-proxy-agent cache-miss
+91 http fetch GET 200 https://registry.npmjs.org/is-stream 166ms (cache miss)
+92 silly packumentCache full:https://registry.npmjs.org/is-stream set size:undefined disposed:false
+93 http fetch GET 200 https://registry.npmjs.org/https-proxy-agent 165ms (cache revalidated)
+94 silly packumentCache full:https://registry.npmjs.org/https-proxy-agent set size:81258 disposed:false
+95 http fetch GET 200 https://registry.npmjs.org/node-fetch 983ms (cache revalidated)
+96 silly packumentCache full:https://registry.npmjs.org/node-fetch set size:896010 disposed:false
+97 silly fetch manifest encoding@^0.1.0
+98 silly packumentCache full:https://registry.npmjs.org/encoding cache-miss
+99 http fetch GET 200 https://registry.npmjs.org/encoding 211ms (cache miss)
+100 silly packumentCache full:https://registry.npmjs.org/encoding set size:undefined disposed:false
+101 silly placeDep node_modules/mongoose https-proxy-agent@5.0.1 OK for: gaxios@5.1.3 want: ^5.0.0
+102 silly placeDep ROOT is-stream@2.0.1 OK for: gaxios@5.1.3 want: ^2.0.0
+103 silly placeDep node_modules/mongoose node-fetch@2.7.0 OK for: gaxios@5.1.3 want: ^2.6.9
+104 silly fetch manifest agent-base@6
+105 silly packumentCache full:https://registry.npmjs.org/agent-base cache-miss
+106 silly fetch manifest whatwg-url@^5.0.0
+107 silly packumentCache full:https://registry.npmjs.org/whatwg-url cache-miss
+108 http fetch GET 200 https://registry.npmjs.org/whatwg-url 141ms (cache revalidated)
+109 silly packumentCache full:https://registry.npmjs.org/whatwg-url set size:170765 disposed:false
+110 http fetch GET 200 https://registry.npmjs.org/agent-base 210ms (cache revalidated)
+111 silly packumentCache full:https://registry.npmjs.org/agent-base set size:72085 disposed:false
+112 silly placeDep node_modules/mongoose agent-base@6.0.2 OK for: https-proxy-agent@5.0.1 want: 6
+113 silly placeDep ROOT @mongodb-js/saslprep@1.4.6 OK for: mongodb@6.20.0 want: ^1.3.0
+114 silly placeDep ROOT mongodb-connection-string-url@3.0.2 OK for: mongodb@6.20.0 want: ^3.0.2
+115 silly fetch manifest sparse-bitfield@^3.0.3
+116 silly packumentCache full:https://registry.npmjs.org/sparse-bitfield cache-miss
+117 silly fetch manifest whatwg-url@^14.1.0 || ^13.0.0
+118 silly packumentCache full:https://registry.npmjs.org/whatwg-url cache-hit
+119 silly fetch manifest @types/whatwg-url@^11.0.2
+120 silly packumentCache full:https://registry.npmjs.org/@types%2fwhatwg-url cache-miss
+121 http fetch GET 200 https://registry.npmjs.org/@types%2fwhatwg-url 165ms (cache revalidated)
+122 silly packumentCache full:https://registry.npmjs.org/@types%2fwhatwg-url set size:25750 disposed:false
+123 http fetch GET 200 https://registry.npmjs.org/sparse-bitfield 1005ms (cache revalidated)
+124 silly packumentCache full:https://registry.npmjs.org/sparse-bitfield set size:18366 disposed:false
+125 silly placeDep ROOT sparse-bitfield@3.0.3 OK for: @mongodb-js/saslprep@1.4.6 want: ^3.0.3
+126 silly fetch manifest memory-pager@^1.0.2
+127 silly packumentCache full:https://registry.npmjs.org/memory-pager cache-miss
+128 http fetch GET 200 https://registry.npmjs.org/memory-pager 115ms (cache revalidated)
+129 silly packumentCache full:https://registry.npmjs.org/memory-pager set size:21090 disposed:false
+130 silly placeDep ROOT @types/whatwg-url@11.0.5 OK for: mongodb-connection-string-url@3.0.2 want: ^11.0.2
+131 silly placeDep ROOT whatwg-url@14.2.0 OK for: mongodb-connection-string-url@3.0.2 want: ^14.1.0 || ^13.0.0
+132 silly fetch manifest @types/webidl-conversions@*
+133 silly packumentCache full:https://registry.npmjs.org/@types%2fwebidl-conversions cache-miss
+134 silly fetch manifest tr46@^5.1.0
+135 silly packumentCache full:https://registry.npmjs.org/tr46 cache-miss
+136 silly fetch manifest webidl-conversions@^7.0.0
+137 silly packumentCache full:https://registry.npmjs.org/webidl-conversions cache-miss
+138 http fetch GET 200 https://registry.npmjs.org/@types%2fwebidl-conversions 141ms (cache revalidated)
+139 silly packumentCache full:https://registry.npmjs.org/@types%2fwebidl-conversions set size:22935 disposed:false
+140 http fetch GET 200 https://registry.npmjs.org/webidl-conversions 164ms (cache revalidated)
+141 silly packumentCache full:https://registry.npmjs.org/webidl-conversions set size:46073 disposed:false
+142 http fetch GET 200 https://registry.npmjs.org/tr46 183ms (cache revalidated)
+143 silly packumentCache full:https://registry.npmjs.org/tr46 set size:47377 disposed:false
+144 silly placeDep ROOT @types/webidl-conversions@7.0.3 OK for: @types/whatwg-url@11.0.5 want: *
+145 silly placeDep ROOT memory-pager@1.5.0 OK for: sparse-bitfield@3.0.3 want: ^1.0.2
+146 silly placeDep ROOT tr46@5.1.1 OK for: whatwg-url@14.2.0 want: ^5.1.0
+147 silly placeDep ROOT webidl-conversions@7.0.0 OK for: whatwg-url@14.2.0 want: ^7.0.0
+148 silly fetch manifest punycode@^2.3.1
+149 silly packumentCache full:https://registry.npmjs.org/punycode cache-miss
+150 http fetch GET 200 https://registry.npmjs.org/punycode 184ms (cache revalidated)
+151 silly packumentCache full:https://registry.npmjs.org/punycode set size:61302 disposed:false
+152 silly placeDep ROOT punycode@2.3.1 OK for: tr46@5.1.1 want: ^2.3.1
+153 silly placeDep node_modules/mongoose whatwg-url@5.0.0 OK for: node-fetch@2.7.0 want: ^5.0.0
+154 silly fetch manifest tr46@~0.0.3
+155 silly packumentCache full:https://registry.npmjs.org/tr46 cache-hit
+156 silly fetch manifest webidl-conversions@^3.0.0
+157 silly packumentCache full:https://registry.npmjs.org/webidl-conversions cache-hit
+158 silly placeDep node_modules/mongoose tr46@0.0.3 OK for: whatwg-url@5.0.0 want: ~0.0.3
+159 silly placeDep node_modules/mongoose webidl-conversions@3.0.1 OK for: whatwg-url@5.0.0 want: ^3.0.0
+160 silly reify mark retired [ '/data/data/com.termux/files/home/node_modules/@types/whatwg-url' ]
+161 silly reify mark retired [ '/data/data/com.termux/files/home/node_modules/bson' ]
+162 silly reify mark retired [ '/data/data/com.termux/files/home/node_modules/kareem' ]
+163 silly reify mark retired [
+163 silly reify   '/data/data/com.termux/files/home/node_modules/mongodb-connection-string-url'
+163 silly reify ]
+164 silly reify mark retired [ '/data/data/com.termux/files/home/node_modules/mongoose' ]
+165 silly reify mark retired [ '/data/data/com.termux/files/home/node_modules/mquery' ]
+166 silly reify moves {
+166 silly reify   '/data/data/com.termux/files/home/node_modules/@types/whatwg-url': '/data/data/com.termux/files/home/node_modules/@types/.whatwg-url-TwZapjnV',
+166 silly reify   '/data/data/com.termux/files/home/node_modules/bson': '/data/data/com.termux/files/home/node_modules/.bson-8gv3zzEO',
+166 silly reify   '/data/data/com.termux/files/home/node_modules/kareem': '/data/data/com.termux/files/home/node_modules/.kareem-qKy7DM5U',
+166 silly reify   '/data/data/com.termux/files/home/node_modules/mongodb-connection-string-url': '/data/data/com.termux/files/home/node_modules/.mongodb-connection-string-url-aBNxfWGE',
+166 silly reify   '/data/data/com.termux/files/home/node_modules/mongoose': '/data/data/com.termux/files/home/node_modules/.mongoose-Cw0EGW6r',
+166 silly reify   '/data/data/com.termux/files/home/node_modules/mquery': '/data/data/com.termux/files/home/node_modules/.mquery-hyN8Ugzl'
+166 silly reify }
+167 silly audit bulk request {
+167 silly audit   accepts: [ '2.0.0' ],
+167 silly audit   'agent-base': [ '7.1.4' ],
+167 silly audit   'base64-js': [ '1.5.1' ],
+167 silly audit   'bignumber.js': [ '9.3.1' ],
+167 silly audit   'body-parser': [ '2.2.2' ],
+167 silly audit   'buffer-equal-constant-time': [ '1.0.1' ],
+167 silly audit   bytes: [ '3.1.2' ],
+167 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+167 silly audit   'call-bound': [ '1.0.4' ],
+167 silly audit   'content-disposition': [ '1.0.1' ],
+167 silly audit   'content-type': [ '1.0.5' ],
+167 silly audit   cookie: [ '0.7.2' ],
+167 silly audit   'cookie-signature': [ '1.2.2' ],
+167 silly audit   cors: [ '2.8.6' ],
+167 silly audit   'data-uri-to-buffer': [ '4.0.1' ],
+167 silly audit   debug: [ '4.4.3' ],
+167 silly audit   depd: [ '2.0.0' ],
+167 silly audit   dotenv: [ '17.4.1' ],
+167 silly audit   'dunder-proto': [ '1.0.1' ],
+167 silly audit   'ecdsa-sig-formatter': [ '1.0.11' ],
+167 silly audit   'ee-first': [ '1.1.1' ],
+167 silly audit   encodeurl: [ '2.0.0' ],
+167 silly audit   'es-define-property': [ '1.0.1' ],
+167 silly audit   'es-errors': [ '1.3.0' ],
+167 silly audit   'es-object-atoms': [ '1.1.1' ],
+167 silly audit   'escape-html': [ '1.0.3' ],
+167 silly audit   etag: [ '1.8.1' ],
+167 silly audit   extend: [ '3.0.2' ],
+167 silly audit   'fetch-blob': [ '3.2.0' ],
+167 silly audit   finalhandler: [ '2.1.1' ],
+167 silly audit   'formdata-polyfill': [ '4.0.10' ],
+167 silly audit   forwarded: [ '0.2.0' ],
+167 silly audit   fresh: [ '2.0.0' ],
+167 silly audit   'function-bind': [ '1.1.2' ],
+167 silly audit   gaxios: [ '7.1.4' ],
+167 silly audit   'gcp-metadata': [ '8.1.2' ],
+167 silly audit   'get-intrinsic': [ '1.3.0' ],
+167 silly audit   'get-proto': [ '1.0.1' ],
+167 silly audit   'google-auth-library': [ '10.6.2' ],
+167 silly audit   'google-logging-utils': [ '1.1.3' ],
+167 silly audit   gopd: [ '1.2.0' ],
+167 silly audit   'has-symbols': [ '1.1.0' ],
+167 silly audit   hasown: [ '2.0.2' ],
+167 silly audit   'http-errors': [ '2.0.1' ],
+167 silly audit   'https-proxy-agent': [ '7.0.6' ],
+167 silly audit   'iconv-lite': [ '0.7.2' ],
+167 silly audit   inherits: [ '2.0.4' ],
+167 silly audit   'ipaddr.js': [ '1.9.1' ],
+167 silly audit   'is-promise': [ '4.0.0' ],
+167 silly audit   'json-bigint': [ '1.0.0' ],
+167 silly audit   jsonwebtoken: [ '9.0.3' ],
+167 silly audit   jwa: [ '2.0.1' ],
+167 silly audit   jws: [ '4.0.1' ],
+167 silly audit   'lodash.includes': [ '4.3.0' ],
+167 silly audit   'lodash.isboolean': [ '3.0.3' ],
+167 silly audit   'lodash.isinteger': [ '4.0.4' ],
+167 silly audit   'lodash.isnumber': [ '3.0.3' ],
+167 silly audit   'lodash.isplainobject': [ '4.0.6' ],
+167 silly audit   'lodash.isstring': [ '4.0.1' ],
+167 silly audit   'lodash.once': [ '4.1.1' ],
+167 silly audit   'math-intrinsics': [ '1.1.0' ],
+167 silly audit   'media-typer': [ '1.1.0' ],
+167 silly audit   'merge-descriptors': [ '2.0.0' ],
+167 silly audit   'mime-db': [ '1.54.0' ],
+167 silly audit   'mime-types': [ '3.0.2' ],
+167 silly audit   mpath: [ '0.9.0' ],
+167 silly audit   ms: [ '2.1.3' ],
+167 silly audit   negotiator: [ '1.0.0' ],
+167 silly audit   'node-domexception': [ '1.0.0' ],
+167 silly audit   'node-fetch': [ '3.3.2' ],
+167 silly audit   'object-assign': [ '4.1.1' ],
+167 silly audit   'object-inspect': [ '1.13.4' ],
+167 silly audit   'on-finished': [ '2.4.1' ],
+167 silly audit   once: [ '1.4.0' ],
+167 silly audit   parseurl: [ '1.3.3' ],
+167 silly audit   'path-to-regexp': [ '8.4.2' ],
+167 silly audit   'proxy-addr': [ '2.0.7' ],
+167 silly audit   qs: [ '6.15.0' ],
+167 silly audit   'range-parser': [ '1.2.1' ],
+167 silly audit   'raw-body': [ '3.0.2' ],
+167 silly audit   router: [ '2.2.0' ],
+167 silly audit   'safe-buffer': [ '5.2.1' ],
+167 silly audit   'safer-buffer': [ '2.1.2' ],
+167 silly audit   semver: [ '7.7.4' ],
+167 silly audit   send: [ '1.2.1' ],
+167 silly audit   'serve-static': [ '2.2.1' ],
+167 silly audit   setprototypeof: [ '1.2.0' ],
+167 silly audit   'side-channel': [ '1.1.0' ],
+167 silly audit   'side-channel-list': [ '1.0.0' ],
+167 silly audit   'side-channel-map': [ '1.0.1' ],
+167 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+167 silly audit   sift: [ '17.1.3' ],
+167 silly audit   statuses: [ '2.0.2' ],
+167 silly audit   toidentifier: [ '1.0.1' ],
+167 silly audit   'type-is': [ '2.0.1' ],
+167 silly audit   unpipe: [ '1.0.0' ],
+167 silly audit   vary: [ '1.1.2' ],
+167 silly audit   'web-streams-polyfill': [ '3.3.3' ],
+167 silly audit   wrappy: [ '1.0.2' ],
+167 silly audit   express: [ '5.2.1' ],
+167 silly audit   mongoose: [ '8.23.0' ],
+167 silly audit   bson: [ '6.10.4' ],
+167 silly audit   kareem: [ '2.6.3' ],
+167 silly audit   mongodb: [ '6.20.0' ],
+167 silly audit   mquery: [ '5.0.0' ],
+167 silly audit   '@mongodb-js/saslprep': [ '1.4.6' ],
+167 silly audit   'mongodb-connection-string-url': [ '3.0.2' ],
+167 silly audit   'sparse-bitfield': [ '3.0.3' ],
+167 silly audit   '@types/whatwg-url': [ '11.0.5' ],
+167 silly audit   'whatwg-url': [ '14.2.0' ],
+167 silly audit   '@types/webidl-conversions': [ '7.0.3' ],
+167 silly audit   'memory-pager': [ '1.5.0' ],
+167 silly audit   tr46: [ '5.1.1' ],
+167 silly audit   'webidl-conversions': [ '7.0.0' ],
+167 silly audit   punycode: [ '2.3.1' ]
+167 silly audit }
+168 http cache mongodb-connection-string-url@https://registry.npmjs.org/mongodb-connection-string-url/-/mongodb-connection-string-url-3.0.2.tgz 0ms (cache hit)
+169 http cache mquery@https://registry.npmjs.org/mquery/-/mquery-5.0.0.tgz 0ms (cache hit)
+170 http cache kareem@https://registry.npmjs.org/kareem/-/kareem-2.6.3.tgz 0ms (cache hit)
+171 http cache mongoose@https://registry.npmjs.org/mongoose/-/mongoose-8.23.0.tgz 0ms (cache hit)
+172 http cache bson@https://registry.npmjs.org/bson/-/bson-6.10.4.tgz 0ms (cache hit)
+173 http cache @types/whatwg-url@https://registry.npmjs.org/@types/whatwg-url/-/whatwg-url-11.0.5.tgz 0ms (cache hit)
+174 http cache mongodb@https://registry.npmjs.org/mongodb/-/mongodb-6.20.0.tgz 0ms (cache hit)
+175 silly tarball no local data for mongodb-connection-string-url@https://registry.npmjs.org/mongodb-connection-string-url/-/mongodb-connection-string-url-3.0.2.tgz. Extracting by manifest.
+176 silly tarball no local data for mquery@https://registry.npmjs.org/mquery/-/mquery-5.0.0.tgz. Extracting by manifest.
+177 silly tarball no local data for kareem@https://registry.npmjs.org/kareem/-/kareem-2.6.3.tgz. Extracting by manifest.
+178 silly tarball no local data for mongoose@https://registry.npmjs.org/mongoose/-/mongoose-8.23.0.tgz. Extracting by manifest.
+179 silly tarball no local data for bson@https://registry.npmjs.org/bson/-/bson-6.10.4.tgz. Extracting by manifest.
+180 silly tarball no local data for @types/whatwg-url@https://registry.npmjs.org/@types/whatwg-url/-/whatwg-url-11.0.5.tgz. Extracting by manifest.
+181 silly tarball no local data for mongodb@https://registry.npmjs.org/mongodb/-/mongodb-6.20.0.tgz. Extracting by manifest.
+182 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 393ms
+183 silly audit report {}
+184 http fetch GET 200 https://registry.npmjs.org/kareem/-/kareem-2.6.3.tgz 372ms (cache miss)
+185 http fetch GET 200 https://registry.npmjs.org/mongodb-connection-string-url/-/mongodb-connection-string-url-3.0.2.tgz 383ms (cache miss)
+186 http fetch GET 200 https://registry.npmjs.org/mquery/-/mquery-5.0.0.tgz 476ms (cache miss)
+187 http fetch GET 200 https://registry.npmjs.org/@types/whatwg-url/-/whatwg-url-11.0.5.tgz 1027ms (cache miss)
+188 http fetch GET 200 https://registry.npmjs.org/bson/-/bson-6.10.4.tgz 1764ms (cache miss)
+189 http fetch GET 200 https://registry.npmjs.org/mongoose/-/mongoose-8.23.0.tgz 3233ms (cache miss)
+190 http fetch GET 200 https://registry.npmjs.org/mongodb/-/mongodb-6.20.0.tgz 4031ms (cache miss)
+191 silly CHANGE node_modules/mquery
+192 silly CHANGE node_modules/mongoose
+193 silly CHANGE node_modules/mongoose/node_modules/mongodb
+194 silly REMOVE node_modules/mongoose/node_modules/gcp-metadata
+195 silly CHANGE node_modules/mongodb-connection-string-url
+196 silly CHANGE node_modules/kareem
+197 silly CHANGE node_modules/bson
+198 silly CHANGE node_modules/@types/whatwg-url
+199 verbose cwd /data/data/com.termux/files/home
+200 verbose os Linux 6.6.89-android15-8-o-gd978de941cbe-4k
+201 verbose node v25.8.2
+202 verbose npm  v11.12.1
+203 verbose exit 0
+204 info ok
